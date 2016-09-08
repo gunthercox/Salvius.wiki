@@ -1,5 +1,6 @@
 # Parts and supplies wishlist
 
+- [Victor SP Motor Controllers](http://www.vexrobotics.com/217-9090.html)
 - [HooToo Wireless Travel Router](http://www.amazon.com/HooToo-Wireless-Travel-Performance--TripMate/dp/B00HZWOQZ6/)
 - [Two 6 Inch Linear Actuators](http://www.amazon.com/ECO-WORTHY-Actuator-Maximum-Mounting-Brackets/dp/B00W6GUSXK/)
 - [Two High-Torque AndyMark Toughboxes](http://www.andymark.com/ToughBox-p/am-toughbox.htm)
